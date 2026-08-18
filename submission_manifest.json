@@ -1,0 +1,22 @@
+{
+  "manifest_version": "submission_manifest.v1",
+  "repo_layout_rules": {
+    "manifest_path": "submission_manifest.json",
+    "readme_path": "README.md",
+    "artifacts_dir": "artifacts",
+    "artifact_extension": ".zip"
+  },
+  "artifacts": [
+    {
+      "family_id": "cf_search_and_rescue",
+      "interface_version": "submission_zip.v1",
+      "artifact_path": "artifacts/cf_search_and_rescue/submission.zip",
+      "sha256": "c5a15f6131a282f8eea6fe78cef93513d7e6d06cabc9c973d4fde338d479639f",
+      "size_bytes": 49631552,
+      "metadata": {
+        "packaged_with": "swarm_cli",
+        "source_dir_name": "sar11"
+      }
+    }
+  ]
+}
